@@ -1,0 +1,28 @@
+.card{
+    width:200px;
+    height:200px;
+    border:2px solid black;
+    display:inline-block;   
+    margin:10px;
+    border-radius: 5px;
+    box-shadow: 5px 5px 10px black;
+    transition:2s;
+}
+
+.desc{
+    padding:0px 2px 0 2px;
+}
+
+img{
+    width:100%;
+    border-radius: 5px 5px 0px 0px;
+}
+
+
+#man:hover{
+    box-shadow: 10px 10px 20px blue;
+}
+
+#woman:hover{
+    box-shadow: 10px 10px 20px rgb(225, 114, 132);
+}
