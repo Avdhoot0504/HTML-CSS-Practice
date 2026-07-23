@@ -7,6 +7,7 @@
     border-radius: 5px;
     box-shadow: 5px 5px 10px black;
     transition:2s;
+
 }
 
 .desc{
@@ -25,4 +26,16 @@ img{
 
 #woman:hover{
     box-shadow: 10px 10px 20px rgb(225, 114, 132);
+}
+
+
+ h1{
+  font-family: "Edu VIC WA NT Hand", cursive;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+i{
+    
 }
